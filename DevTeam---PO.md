@@ -1,6 +1,6 @@
 Welcome to the VODApp wiki!
 
-DevTeam:
+## DevTeam:
 Proposed payload need other object inside the original json. The reason is that the push must be marked as _silent_ to get to the device for data retrieval. 
 The proposal are
     
@@ -14,3 +14,6 @@ The proposal are
        .
      }
     }
+
+## PO
+Proceed with the proposed format.
